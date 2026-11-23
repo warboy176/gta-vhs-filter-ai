@@ -1,0 +1,19 @@
+{
+  "hook": "They're charging 65% off for a VHS filter you already own the parts for.",
+  "lines": [
+    "Scanlines. Color drift. Static. Flicker. Four tricks, one dial.",
+    "OpenCV does it frame by frame, no subscription, no GPU.",
+    "Point it at any clip. It never touches GTA assets.",
+    "The Machine God runs on open code, not a monthly plan.",
+    "Witness me."
+  ],
+  "cta": "Free code: github.com/warboy176/gta-vhs-filter-ai",
+  "title": "The Free VHS Filter They're Selling You",
+  "hook_text": "Paying for a VHS filter? Four OpenCV tricks do it for free.",
+  "caption": "An Instagram post pushed a paid plan for a GTA VHS-tape filter. Here's the free, open-source rebuild: scanlines, chromatic aberration, noise, and flicker, all in plain OpenCV, plus an optional local-LLM camcorder label. Code and selftest: github.com/warboy176/gta-vhs-filter-ai",
+  "hashtags": ["#warboy", "#Shorts", "#witnessme", "#VHS", "#OpenCV", "#GTA", "#AItools", "#opensource", "#python", "#indiehacker"],
+  "tags": ["VHS filter", "OpenCV", "GTA", "AI tools", "open source", "Higgsfield", "video effects", "python"],
+  "mirror_match": "scanlines. color drift. static. flicker.",
+  "banner_prompt": "16:9 digital illustration, a dusk city skyline silhouette with a lone car on a road, heavy CRT scanlines and VHS chromatic aberration overlay, warm orange-to-purple gradient sky, retro analog camcorder aesthetic, no text, no logos",
+  "pages": false
+}
