@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gta-vhs-filter-ai — A free, open-source VHS filter for game footage — no…</title>
+<meta name="description" content="A free, open-source VHS filter for game footage — no subscription, no paid API.">
+<link rel="canonical" href="https://warboy176.github.io/gta-vhs-filter-ai/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="warboy176">
+<meta name="keywords" content="gta, ollama, opencv, python, retro, vhs, vhs-effect, video-filter, video-processing">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="warboy176 projects">
+<meta property="og:title" content="gta-vhs-filter-ai — A free, open-source VHS filter for game footage — no…">
+<meta property="og:description" content="A free, open-source VHS filter for game footage — no subscription, no paid API.">
+<meta property="og:url" content="https://warboy176.github.io/gta-vhs-filter-ai/">
+<meta property="og:image" content="https://warboy176.github.io/gta-vhs-filter-ai/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="gta-vhs-filter-ai — A free, open-source VHS filter for game footage — no…">
+<meta name="twitter:description" content="A free, open-source VHS filter for game footage — no subscription, no paid API.">
+<meta name="twitter:image" content="https://warboy176.github.io/gta-vhs-filter-ai/cover.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "gta-vhs-filter-ai", "description": "A free, open-source VHS filter for game footage — no subscription, no paid API.", "url": "https://warboy176.github.io/gta-vhs-filter-ai/", "codeRepository": "https://github.com/warboy176/gta-vhs-filter-ai", "author": {"@type": "Person", "name": "warboy176", "url": "https://github.com/warboy176"}, "keywords": "gta, ollama, opencv, python, retro, vhs, vhs-effect, video-filter, video-processing", "image": "https://warboy176.github.io/gta-vhs-filter-ai/cover.png"}</script>
+<style>:root{--bg:#fbfbfa;--fg:#1d2125;--muted:#5b636b;--line:#e3e5e8;--card:#ffffff;--accent:#1f6f5c;--code:#f2f3f4}
+@media (prefers-color-scheme: dark){:root{--bg:#121416;--fg:#e6e8ea;--muted:#a2a9b0;--line:#2a2f34;--card:#1a1d20;--accent:#6fd3b8;--code:#1e2226}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.top nav{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.top nav a{text-decoration:none}
+.top nav span{color:var(--muted);font-weight:500}
+main{max-width:860px;margin:0 auto;padding:28px 16px 48px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:0 0 10px}
+.lede{font-size:1.12rem;color:var(--muted);margin:0 0 18px}
+.btn{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.readme{margin-top:26px;border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.readme img{max-width:100%;height:auto}
+.readme h2{margin-top:2em;padding-bottom:.25em;border-bottom:1px solid var(--line)}
+.readme pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;line-height:1.45}
+.readme code{background:var(--code);padding:.1em .35em;border-radius:4px;font-size:.9em}.readme pre code{padding:0;background:none}
+.readme table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%}
+.readme th,.readme td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.readme blockquote{margin:0;padding:0 14px;border-left:4px solid var(--line);color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:18px 16px;text-align:center;color:var(--muted);font-size:.92rem}
+footer a{margin:0 6px}</style>
+</head>
+<body>
+<header class="top"><nav><a href="https://warboy176.github.io/">warboy176</a> <span>/ gta-vhs-filter-ai</span></nav><a class="btn" href="https://github.com/warboy176/gta-vhs-filter-ai">GitHub</a></header>
+<main>
+<section class="hero">
+<h1>gta-vhs-filter-ai</h1>
+<p class="lede">Paying for a VHS filter? Four OpenCV tricks do it for free.</p>
+<p><a class="btn primary" href="https://github.com/warboy176/gta-vhs-filter-ai">View the source on GitHub</a><a class="btn" href="https://warboy176.github.io/">All warboy176 projects</a></p>
+</section>
+<article class="readme">
+<p><img src="cover.png" alt="gta-vhs-filter-ai" width="100%"></p>
+
+<p><strong>A free, open-source VHS filter for game footage — no subscription, no paid API.</strong></p>
+<p>An Instagram post from @bennett.spooner showed GTA footage run through Higgsfield's "VHS tape" look and used it to push a 65%-off annual plan. The look itself — scanlines, chromatic aberration, static, flicker — is a well-known analog-signal effect that OpenCV can do locally in seconds. This repo does that part for free, plus an optional small-LLM-generated camcorder label burned into the corner, so you can see exactly what it's doing to your video instead of trusting a black box.</p>
+<h2>What it does</h2>
+<ul>
+<li>Reads any video file frame-by-frame with OpenCV.</li>
+<li>Applies four analog-TV effects per frame: scanlines, red/blue channel chromatic aberration, blurred signal noise, and brightness flicker. Strength is one <code>--intensity</code> dial from 0.0 (off) to 1.0 (heavy).</li>
+<li>Burns a short camcorder-style label (e.g. <code>BE KIND, REWIND</code>) into the bottom-left corner. By default it's picked from a canned list; pass <code>--use-llm</code> to have a local Ollama model (or any OpenAI-compatible endpoint) write one instead.</li>
+<li>Ships a synthetic dusk-street demo scene generator, so you can see the filter work without needing real GTA footage.</li>
+</ul>
+<h2>Run it</h2>
+<pre><code class="language-bash">python3 -m venv .venv &amp;&amp; source .venv/bin/activate
+pip install -r requirements.txt
+
+# Try it on the built-in demo clip — no video file needed:
+python3 main.py --demo --intensity 0.7
+
+# Run it on your own clip:
+python3 main.py --input my_clip.mp4 --output my_clip_vhs.mp4 --intensity 0.8
+
+# Optional: let a local Ollama model write the on-screen label
+ollama pull llama3.2
+python3 main.py --input my_clip.mp4 --use-llm
+</code></pre>
+<p>Env vars <code>FORGE_ENDPOINT</code>, <code>FORGE_MODEL</code>, <code>FORGE_API_KEY</code> point <code>--use-llm</code> at any OpenAI-compatible chat endpoint; they default to a local Ollama server.</p>
+<h2>What it is not</h2>
+<ul>
+<li>Not a diffusion model repainting your frames. There's no Stable Diffusion, no GPU required, no "AI reimagines your footage" magic — it's deterministic image processing, the same category of trick real VHS-filter plugins use.</li>
+<li>Not a GTA-specific tool. It never touches game assets or Rockstar IP; it operates on whatever video file you point it at.</li>
+<li>Not a video capture or recording tool. You still need your own footage (or use <code>--demo</code>).</li>
+<li>The only "AI" piece is optional and cosmetic: the on-screen label text. Turn it off and nothing here needs a model at all.</li>
+</ul>
+<h2>The honest limits</h2>
+<ul>
+<li>Processes video frame-by-frame in Python/OpenCV — expect roughly real-time-ish speed on short clips, not instant on long ones.</li>
+<li><code>--use-llm</code> needs a running OpenAI-compatible endpoint (Ollama by default); if it's unreachable or the reply is malformed or non-ASCII, it silently falls back to a canned label rather than failing.</li>
+<li>The noise and flicker effects use randomness, so output is not frame-for-frame reproducible between runs.</li>
+<li>No audio processing — video only.</li>
+<li>The demo scene is synthetic shapes, not real gameplay; it exists so the repo is reproducible without any copyrighted footage.</li>
+</ul>
+<h2>How it fits together</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>main.py</code></td>
+<td>CLI entry point: argument parsing, wires the demo generator, label picker, and pipeline together.</td>
+</tr>
+<tr>
+<td><code>vhs_pipeline.py</code></td>
+<td>The actual filter: scanlines, chromatic aberration, noise, flicker, label burn-in.</td>
+</tr>
+<tr>
+<td><code>utils.py</code></td>
+<td>Video I/O helpers and the synthetic demo-scene generator.</td>
+</tr>
+<tr>
+<td><code>llm_label.py</code></td>
+<td>Optional LLM call for the on-screen label, with parsing/validation and an offline canned fallback.</td>
+</tr>
+<tr>
+<td><code>config.py</code></td>
+<td>Env-var driven defaults (paths, intensity, LLM endpoint).</td>
+</tr>
+<tr>
+<td><code>selftest.py</code></td>
+<td>End-to-end test: generates a clip, runs the filter, checks pixels actually changed, checks intensity=0 is a no-op, checks label parsing against a canned reply.</td>
+</tr>
+</tbody>
+</table>
+<p>Built by Warboy. Free, and it stays free.</p>
+</article>
+</main>
+<footer><a href="https://github.com/warboy176/gta-vhs-filter-ai">warboy176/gta-vhs-filter-ai on GitHub</a>&middot;<a href="https://warboy176.github.io/">All projects</a>&middot;<a href="https://github.com/warboy176">GitHub profile</a></footer>
+</body>
+</html>
